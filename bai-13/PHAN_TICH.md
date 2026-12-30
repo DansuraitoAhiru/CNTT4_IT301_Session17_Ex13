@@ -4,9 +4,9 @@
 
 | Hàm | Đầu vào (kiểu dữ liệu) | Trả về khi hợp lệ | Trả về trong các bẫy |
 |---|---|---|---|
-| `count_overtakes_v1` | `arrivals`(list) | Số cặp chuyến vượt nhau | List rỗng hoặc 1 phần tử: trả về `0`; giờ bằng nhau: không tính |
-| `count_overtakes_v2` | `arrivals`(list)| Số cặp chuyến vượt nhau | List rỗng hoặc 1 phần tử: trả về `0`; giờ bằng nhau: không tính |
-| `overtake_report` | `arrivals`(list) | Chuỗi thông báo số cặp vượt nhau trên tổng số cặp | List rỗng: `"Không có chuyến"`; không có cặp vượt nhau: `"Không có cặp chuyến nào vượt nhau"` |
+| `count_overtakes_v1` | ds khung giờ của chuyến đi (list) | Số cặp chuyến vượt nhau | List rỗng hoặc 1 phần tử: trả về `0`; giờ bằng nhau: không tính |
+| `count_overtakes_v2` | ds khung giờ của chuyến đi (list)| Số cặp chuyến vượt nhau | List rỗng hoặc 1 phần tử: trả về `0`; giờ bằng nhau: không tính |
+| `overtake_report` | ds khung giờ của chuyến đi (list) | Chuỗi thông báo số cặp vượt nhau trên tổng số cặp | List rỗng: `"Không có chuyến"`; không có cặp vượt nhau: `"Không có cặp chuyến nào vượt nhau"` |
 
 Cả hai giải pháp đều không làm thay đổi danh sách đầu vào. Vì giờ có định dạng `"HH:MM"` và luôn có hai chữ số nên có thể so sánh trực tiếp bằng chuỗi.
 
