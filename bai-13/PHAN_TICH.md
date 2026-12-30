@@ -8,7 +8,6 @@
 | `count_overtakes_v2` | ds khung giờ của chuyến đi (list)| Số cặp chuyến vượt nhau | List rỗng hoặc 1 phần tử: trả về `0`; giờ bằng nhau: không tính |
 | `overtake_report` | ds khung giờ của chuyến đi (list) | Chuỗi thông báo số cặp vượt nhau trên tổng số cặp | List rỗng: `"Không có chuyến"`; không có cặp vượt nhau: `"Không có cặp chuyến nào vượt nhau"` |
 
-Cả hai giải pháp đều không làm thay đổi danh sách đầu vào. Vì giờ có định dạng `"HH:MM"` và luôn có hai chữ số nên có thể so sánh trực tiếp bằng chuỗi.
 
 ## 2. Giải pháp 1: ý tưởng, minh họa, giải thuật từng bước
 
