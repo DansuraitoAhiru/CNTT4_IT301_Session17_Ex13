@@ -13,6 +13,7 @@ def count_overtakes_v1(arrivals):
 # arrivals = ["20:40", "17:05", "21:55", "12:30", "12:05", "11:50"]
 # print(count_overtakes_v1(arrivals))
 
+
 def merge_count(arrivals):
     if len(arrivals) <= 1:
         return arrivals.copy(), 0
@@ -71,22 +72,22 @@ if __name__ == "__main__":
     print("Dữ liệu gốc:", arrivals)
 
 
-import random
-import timeit
-import platform
-import sys
+# import random
+# import timeit
+# import platform
+# import sys
 
-# Tạo dữ liệu cố định để so sánh công bằng
-rng = random.Random(17)
+# # Tạo dữ liệu cố định để so sánh công bằng
+# rng = random.Random(17)
 
-def tao_du_lieu(n):
-    return [
-        "%02d:%02d" % (
-            rng.randint(0, 23),
-            rng.randint(0, 59)
-        )
-        for _ in range(n)
-    ]
+# def tao_du_lieu(n):
+#     return [
+#         "%02d:%02d" % (
+#             rng.randint(0, 23),
+#             rng.randint(0, 59)
+#         )
+#         for _ in range(n)
+#     ]
 
 
 # # Đếm phép so sánh của giải pháp 1
